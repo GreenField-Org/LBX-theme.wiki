@@ -3,7 +3,7 @@ https://www.leanbiologix.com/
 
 ## Do you have a color theme in mind?
 
-- [ ] Current LOGO is blue, green, white
+- [x] Current LOGO is blue, green, white
 
 ## What do you not like about the site?
 
