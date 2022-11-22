@@ -5,7 +5,7 @@ https://www.leanbiologix.com/
 
 - [x] Current LOGO is blue, green, white (
 ![](https://www.leanbiologix.com/wp-content/uploads/2020/02/Lean-Biologix-logo.png)
-)[LOGO]
+)
 
 ## What do you not like about the site?
 
