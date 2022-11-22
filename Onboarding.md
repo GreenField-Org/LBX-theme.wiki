@@ -1,6 +1,6 @@
-> > > Client Onboarding
-> > > Lean Biologix
-> > > https://www.leanbiologix.com/
+## Client Onboarding
+### Lean Biologix
+https://www.leanbiologix.com/
 
 1. Do you have a color theme in mind?
 a. Current LOGO is blue, green, white
