@@ -28,16 +28,16 @@ https://www.leanbiologix.com/
 > > - Should say we are a consulting company not just service provider
 - [ ] Supply chain testing tab
 > > - Don’t use “pain points” or “reinventing the wheel”
--  Facility and asset management tab
-- [ ] Has years working with wording change
-- [ ] Anywhere that has an internet connection
-- [ ] Don’t use this phrase
--- Project Management Tab
-- [ ] We we we we we
-- Careers tab
-- [ ] IT BA Role
-- [ ] Remove aren't afraid
-- [ ] Remove the words fail and courage
+- [ ] Facility and asset management tab
+> > - Has years working with wording change
+> > - Anywhere that has an internet connection
+> > - Don’t use this phrase
+- [ ] Project Management Tab
+> > - We we we we we
+- [ ] Careers tab
+> > - IT BA Role
+> > - Remove aren't afraid
+> > - Remove the words fail and courage
 
 ## Do you have preferred places for lead conversion?
 
