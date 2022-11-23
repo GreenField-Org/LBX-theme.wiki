@@ -20,7 +20,7 @@ https://www.leanbiologix.com/
 - [ ] Lets us -&gt; Allow us to
 - [ ] Problems to -&gt; needs &amp;
 - [ ] That have -&gt; with
-- Services tab 
+- Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
 - [ ] broken link to image
 - About Page:
 - [ ] Minimum should mention founders maybe Jim/Mike
