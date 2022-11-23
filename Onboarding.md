@@ -22,7 +22,7 @@ https://www.leanbiologix.com/
 > > - That have -&gt; with
 - [ ] Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
 > > - broken link to image
-- [ ] About Page:
+- [ ] About Page: [#4 - Services page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/4)
 > > - Minimum should mention founders maybe Jim/Mike
 > > - Founded date
 > > - Should say we are a consulting company not just service provider
