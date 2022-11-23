@@ -14,7 +14,7 @@ https://www.leanbiologix.com/
 - Images need to be not the focus, faded, transparency or gradients used
 - Layout of the header looks choppy (phone email button)
 - Links expand or highlight to be more visually dynamic / less static
-- When we click the book a consult button can it just like pop up rather than take to new page?
+- [ ] When we click the book a consult button can it just like pop up rather than take to new page?
 - [ ] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
 > > - Delete/reword “current” and “innovative”
 > > - Lets us -&gt; Allow us to
