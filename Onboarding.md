@@ -28,7 +28,7 @@ https://www.leanbiologix.com/
 > > - Should say we are a consulting company not just service provider
 - [ ] Supply chain testing tab [#5 Supply Chain page copy](https://github.com/GreenField-Org/LBX-theme/issues/5)
 > > - Don’t use “pain points” or “reinventing the wheel”
-- [ ] Facility and asset management tab
+- [ ] Facility and asset management tab [#10 - Copy of Facility and Management tab](https://github.com/GreenField-Org/LBX-theme/issues/10)
 > > - Has years working with wording change
 > > - Anywhere that has an internet connection
 > > - Don’t use this phrase
