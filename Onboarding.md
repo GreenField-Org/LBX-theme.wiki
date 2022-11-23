@@ -32,7 +32,7 @@ https://www.leanbiologix.com/
 > > - Has years working with wording change
 > > - Anywhere that has an internet connection
 > > - Don’t use this phrase
-- [ ] Project Management Tab
+- [ ] Project Management Tab [#9 - PM Copy](https://github.com/GreenField-Org/LBX-theme/issues/9)
 > > - We we we we we
 - [ ] Careers tab
 > > - IT BA Role
