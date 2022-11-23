@@ -34,7 +34,8 @@ https://www.leanbiologix.com/
 > > - Don’t use this phrase
 - [ ] Project Management Tab [#9 - PM Copy](https://github.com/GreenField-Org/LBX-theme/issues/9)
 > > - We we we we we
-- [ ] Careers tab
+- [ ] Careers tab [#13 - Career Copy](https://github.com/GreenField-Org/LBX-theme/issues/13)
+
 > > - IT BA Role
 > > - Remove aren't afraid
 > > - Remove the words fail and courage
