@@ -22,12 +22,12 @@ https://www.leanbiologix.com/
 > > - That have -&gt; with
 - [ ] Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
 > > - broken link to image
-- About Page:
-- [ ] Minimum should mention founders maybe Jim/Mike
-- [ ] Founded date
-- [ ] Should say we are a consulting company not just service provider
-- Supply chain testing tab
-- [ ] Don’t use “pain points” or “reinventing the wheel”
+- [ ] About Page:
+> > - Minimum should mention founders maybe Jim/Mike
+> > - Founded date
+> > - Should say we are a consulting company not just service provider
+- [ ] Supply chain testing tab
+> > - Don’t use “pain points” or “reinventing the wheel”
 -  Facility and asset management tab
 - [ ] Has years working with wording change
 - [ ] Anywhere that has an internet connection
