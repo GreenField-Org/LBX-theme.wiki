@@ -41,8 +41,10 @@ https://www.leanbiologix.com/
 
 ## Do you have preferred places for lead conversion?
 
-- [ ] Services pages and project pages
-- [ ] Learn more and content gives
+- [ ] Lead Generation [#12 - Lead Gen](https://github.com/GreenField-Org/LBX-theme/issues/12)
+ 
+> > - Services pages and project pages
+> > - Learn more and content gives
 
 ## What functionality and features are necessary?
 
