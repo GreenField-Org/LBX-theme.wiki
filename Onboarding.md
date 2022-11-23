@@ -14,32 +14,33 @@ https://www.leanbiologix.com/
 - Links expand or highlight to be more visually dynamic / less static
 - When we click the book a consult button can it just like pop up rather than take to new page?
 - Home page:
--- Delete/reword “current” and “innovative”
--- Lets us -&gt; Allow us to
--- Problems to -&gt; needs &amp;
--- That have -&gt; with
--- Services tab is broken link to image
+- [ ] Delete/reword “current” and “innovative”
+- [ ] Lets us -&gt; Allow us to
+- [ ] Problems to -&gt; needs &amp;
+- [ ] That have -&gt; with
+- Services tab 
+- [ ] broken link to image
 - About Page:
--- Minimum should mention founders maybe Jim/Mike
--- Founded date
--- Should say we are a consulting company not just service provider
+- [ ] Minimum should mention founders maybe Jim/Mike
+- [ ] Founded date
+- [ ] Should say we are a consulting company not just service provider
 - Supply chain testing tab
--- Don’t use “pain points” or “reinventing the wheel”
+- [ ] Don’t use “pain points” or “reinventing the wheel”
 -  Facility and asset management tab
---  Has years working with wording change
---  Anywhere that has an internet connection
---  Don’t use this phrase
---  Project Management Tab
-- We we we we we
+- [ ] Has years working with wording change
+- [ ] Anywhere that has an internet connection
+- [ ] Don’t use this phrase
+-- Project Management Tab
+- [ ] We we we we we
 - Careers tab
--- IT BA Role
---- Remove arent afraid
---- Remove the words fail and courage
+- [ ] IT BA Role
+- [ ] Remove aren't afraid
+- [ ] Remove the words fail and courage
 
 ## Do you have preferred places for lead conversion?
 
-- Services pages and project pages
-- Learn more and content gives
+- [ ] Services pages and project pages
+- [ ] Learn more and content gives
 
 ## What functionality and features are necessary?
 
@@ -48,8 +49,8 @@ https://www.leanbiologix.com/
 ## What is the primary message of your company?
 
 - In the Works, but the flavor is -
--- Lean Biologix is a unique service provider for regulated manufacturers. We leverage a combination of current technology and lean principles to deliver efficient and manageable solutions.
--- Our close integration with your internal resources lets us fully understand your problems to provide sustainable process improvements that have a lasting impact.
+- [ ] Lean Biologix is a unique service provider for regulated manufacturers. We leverage a combination of current technology and lean principles to deliver efficient and manageable solutions.
+- [ ] Our close integration with your internal resources lets us fully understand your problems to provide sustainable process improvements that have a lasting impact.
 
 ## What is the style of website you’re looking for?
 
@@ -81,7 +82,7 @@ https://www.leanbiologix.com/
 ## Do you have graphics to provide?
 
 - We have some stock photos but need to get some new pics
--- https://www.leanbiologix.com/services/supply-chain/ is the first to go
+- [ ] https://www.leanbiologix.com/services/supply-chain/ is the first to go
 
 ## Examples of websites we like (competitors):
 - https://www.modality-solutions.com/
