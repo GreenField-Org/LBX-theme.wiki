@@ -11,7 +11,10 @@ https://www.leanbiologix.com/
 ## What do you not like about the site?
 
 - We need to design for mobile first
-- Images need to be not the focus, faded, transparency or gradients used [#11 - Find stock images](https://github.com/GreenField-Org/LBX-theme/issues/11)
+- [ ] Images need to be not the focus, faded, transparency or gradients used [#11 - Find stock images](https://github.com/GreenField-Org/LBX-theme/issues/11)
+
+> > - https://www.leanbiologix.com/services/supply-chain/ is the first to go
+
 - Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
 - [ ] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
 - [ ] When we click the book a consult button can it just like pop up rather than take to new page? [#5 - Adding Calendly pop-up when clicking on 'book a consult'](https://github.com/GreenField-Org/LBX-theme/issues/6)
@@ -87,7 +90,6 @@ https://www.leanbiologix.com/
 ## Do you have graphics to provide?
 
 - We have some stock photos but need to get some new pics
-- [ ] https://www.leanbiologix.com/services/supply-chain/ is the first to go
 
 ## Examples of websites we like (competitors):
 - https://www.modality-solutions.com/
