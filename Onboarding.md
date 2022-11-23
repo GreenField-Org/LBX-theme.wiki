@@ -26,7 +26,7 @@ https://www.leanbiologix.com/
 > > - Minimum should mention founders maybe Jim/Mike
 > > - Founded date
 > > - Should say we are a consulting company not just service provider
-- [ ] Supply chain testing tab
+- [ ] Supply chain testing tab [#5 Supply Chain page copy](https://github.com/GreenField-Org/LBX-theme/issues/5)
 > > - Don’t use “pain points” or “reinventing the wheel”
 - [ ] Facility and asset management tab
 > > - Has years working with wording change
