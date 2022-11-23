@@ -13,7 +13,7 @@ https://www.leanbiologix.com/
 - We need to design for mobile first
 - Images need to be not the focus, faded, transparency or gradients used
 - Layout of the header looks choppy (phone email button)
-- Links expand or highlight to be more visually dynamic / less static
+- [ ] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
 - [ ] When we click the book a consult button can it just like pop up rather than take to new page? [#5 - Adding Calendly pop-up when clicking on 'book a consult'](https://github.com/GreenField-Org/LBX-theme/issues/6)
 - [ ] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
 > > - Delete/reword “current” and “innovative”
