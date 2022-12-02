@@ -101,4 +101,4 @@ https://www.leanbiologix.com/
 
 ## Additional tickets
 
-- [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar)(https://github.com/GreenField-Org/LBX-theme/issues/15)
+- [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar](https://github.com/GreenField-Org/LBX-theme/issues/15)
