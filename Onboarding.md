@@ -97,3 +97,8 @@ https://www.leanbiologix.com/
 - https://www.networkpartners.com/service/packaging-engineering/
 - https://www.linkedin.com/company/kymanox/about/
 - https://sequenceqcs.com/
+
+
+## Additional tickets
+
+- [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar)(https://github.com/GreenField-Org/LBX-theme/issues/15)
