@@ -5,6 +5,7 @@ https://www.leanbiologix.com/
 
 - [x] Current LOGO is blue, green, white
 ![](https://www.leanbiologix.com/wp-content/uploads/2020/02/Lean-Biologix-logo.png)
+Green - #8cc63f, Blue - #0c74bc
 
 - [x] Add logo to site [#1 - Add logo in WP Dashboard](https://github.com/GreenField-Org/LBX-theme/issues/1)
 
