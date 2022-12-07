@@ -6,7 +6,7 @@ https://www.leanbiologix.com/
 - [x] Current LOGO is blue, green, white
 ![](https://www.leanbiologix.com/wp-content/uploads/2020/02/Lean-Biologix-logo.png)
 
-- [ ] Add logo to site [#1 - Add logo in WP Dashboard](https://github.com/GreenField-Org/LBX-theme/issues/1)
+- [x] Add logo to site [#1 - Add logo in WP Dashboard](https://github.com/GreenField-Org/LBX-theme/issues/1)
 
 ## What do you not like about the site?
 
@@ -23,7 +23,7 @@ https://www.leanbiologix.com/
 > > - Lets us -&gt; Allow us to
 > > - Problems to -&gt; needs &amp;
 > > - That have -&gt; with
-- [ ] Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
+- [x] Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
 > > - broken link to image
 - [ ] About Page: [#4 - Services page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/4)
 > > - Minimum should mention founders maybe Jim/Mike
@@ -103,6 +103,6 @@ https://www.leanbiologix.com/
 
 - [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar](https://github.com/GreenField-Org/LBX-theme/issues/15)
 - [ ] Change theme on About Page [#19 - Theme - About](https://github.com/GreenField-Org/LBX-theme/issues/19)
-- [ ] Change theme on Contact Page [#20 - Theme - Contact](https://github.com/GreenField-Org/LBX-theme/issues/20)
+- [x] Change theme on Contact Page [#20 - Theme - Contact](https://github.com/GreenField-Org/LBX-theme/issues/20)
 - [ ] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
-- [ ] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
+- [x] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
