@@ -102,3 +102,7 @@ https://www.leanbiologix.com/
 ## Additional tickets
 
 - [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar](https://github.com/GreenField-Org/LBX-theme/issues/15)
+- [ ] Change theme on About Page [#19 - Theme - About](https://github.com/GreenField-Org/LBX-theme/issues/19)
+- [ ] Change theme on Contact Page [#20 - Theme - Contact](https://github.com/GreenField-Org/LBX-theme/issues/20)
+- [ ] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
+- [ ] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
