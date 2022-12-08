@@ -16,7 +16,7 @@ Green - #8cc63f, Blue - #0c74bc
 
 > > - https://www.leanbiologix.com/services/supply-chain/ is the first to go
 
-- Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
+- [ ] Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
 - [ ] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
 - [ ] When we click the book a consult button can it just like pop up rather than take to new page? [#5 - Adding Calendly pop-up when clicking on 'book a consult'](https://github.com/GreenField-Org/LBX-theme/issues/6)
 - [ ] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
@@ -103,7 +103,7 @@ Green - #8cc63f, Blue - #0c74bc
 ## Additional tickets
 
 - [ ] Create Sidebar theme to be used on Service Pages [#15 - Theme - Sidebar](https://github.com/GreenField-Org/LBX-theme/issues/15)
-- [ ] Change theme on About Page [#19 - Theme - About](https://github.com/GreenField-Org/LBX-theme/issues/19)
+- [x] Change theme on About Page [#19 - Theme - About](https://github.com/GreenField-Org/LBX-theme/issues/19)
 - [x] Change theme on Contact Page [#20 - Theme - Contact](https://github.com/GreenField-Org/LBX-theme/issues/20)
-- [ ] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
+- [x] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
 - [x] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
