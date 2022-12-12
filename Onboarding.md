@@ -12,12 +12,12 @@ Green - #8cc63f, Blue - #0c74bc
 ## What do you not like about the site?
 
 - We need to design for mobile first
-- [ ] Images need to be not the focus, faded, transparency or gradients used [#11 - Find stock images](https://github.com/GreenField-Org/LBX-theme/issues/11)
+- [x] Images need to be not the focus, faded, transparency or gradients used [#11 - Find stock images](https://github.com/GreenField-Org/LBX-theme/issues/11)
 
 > > - https://www.leanbiologix.com/services/supply-chain/ is the first to go
 
-- [ ] Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
-- [ ] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
+- [x] Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
+- [x] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
 - [ ] When we click the book a consult button can it just like pop up rather than take to new page? [#5 - Adding Calendly pop-up when clicking on 'book a consult'](https://github.com/GreenField-Org/LBX-theme/issues/6)
 - [ ] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
 > > - Delete/reword “current” and “innovative”
@@ -26,13 +26,13 @@ Green - #8cc63f, Blue - #0c74bc
 > > - That have -&gt; with
 - [x] Services tab [#3 - Services Page broken image](https://github.com/GreenField-Org/LBX-theme/issues/3)
 > > - broken link to image
-- [ ] About Page: [#4 - Services page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/4)
+- [x] About Page: [#4 - Services page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/4)
 > > - Minimum should mention founders maybe Jim/Mike
 > > - Founded date
 > > - Should say we are a consulting company not just service provider
-- [ ] Supply chain testing tab [#5 Supply Chain page copy](https://github.com/GreenField-Org/LBX-theme/issues/5)
+- [x] Supply chain testing tab [#5 Supply Chain page copy](https://github.com/GreenField-Org/LBX-theme/issues/5)
 > > - Don’t use “pain points” or “reinventing the wheel”
-- [ ] Facility and asset management tab [#10 - Copy of Facility and Management tab](https://github.com/GreenField-Org/LBX-theme/issues/10)
+- [x] Facility and asset management tab [#10 - Copy of Facility and Management tab](https://github.com/GreenField-Org/LBX-theme/issues/10)
 > > - Has years working with wording change
 > > - Anywhere that has an internet connection
 > > - Don’t use this phrase
