@@ -36,9 +36,9 @@ Green - #8cc63f, Blue - #0c74bc
 > > - Has years working with wording change
 > > - Anywhere that has an internet connection
 > > - Don’t use this phrase
-- [ ] Project Management Tab [#9 - PM Copy](https://github.com/GreenField-Org/LBX-theme/issues/9)
+- [x] Project Management Tab [#9 - PM Copy](https://github.com/GreenField-Org/LBX-theme/issues/9)
 > > - We we we we we
-- [ ] Careers tab [#13 - Career Copy](https://github.com/GreenField-Org/LBX-theme/issues/13)
+- [x] Careers tab [#13 - Career Copy](https://github.com/GreenField-Org/LBX-theme/issues/13)
 
 > > - IT BA Role
 > > - Remove aren't afraid
