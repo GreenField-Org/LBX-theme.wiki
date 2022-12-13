@@ -111,3 +111,4 @@ Green - #8cc63f, Blue - #0c74bc
 - [ ] [#24 Call To Action Space](https://github.com/GreenField-Org/LBX-theme/issues/24)
 - [ ] [#26 Header Images](https://github.com/GreenField-Org/LBX-theme/issues/26)
 - [ ] [#27 Content Padding on desktop](https://github.com/GreenField-Org/LBX-theme/issues/27)
+- [ ] [#28 Header image change](https://github.com/GreenField-Org/LBX-theme/issues/28)
