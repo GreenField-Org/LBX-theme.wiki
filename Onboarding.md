@@ -110,3 +110,4 @@ Green - #8cc63f, Blue - #0c74bc
 - [ ] [#23 - Add footer with capabilities and the contact information.](https://github.com/GreenField-Org/LBX-theme/issues/23) 
 - [ ] [#24 Call To Action Space](https://github.com/GreenField-Org/LBX-theme/issues/24)
 - [ ] [#26 Header Images](https://github.com/GreenField-Org/LBX-theme/issues/26)
+- [ ] [#27 Content Padding on desktop](https://github.com/GreenField-Org/LBX-theme/issues/27)
