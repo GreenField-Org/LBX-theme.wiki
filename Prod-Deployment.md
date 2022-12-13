@@ -1,6 +1,6 @@
 # Production deployment checklist
 
-High volume traffic time to avoid: 
+High volume traffic time to avoid: Working hours are the most popular. Per Matt: 8PM or a little earlier will be fine.
 
 ## Image Migration
 - [ ] Time Estimation: 30 minutes
@@ -8,8 +8,10 @@ High volume traffic time to avoid:
 ## Theme Customization 
 - [ ] Header changes
 - [ ] Footer changes
+- [ ] Add blog post template in Theme Builder and select option to apply to all posts
 
 ## Theme Options
+- [ ] Enable 'Back to Top' button in theme options
 
 
 ## Page Walkthrough
