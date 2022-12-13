@@ -107,3 +107,5 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] Change theme on Contact Page [#20 - Theme - Contact](https://github.com/GreenField-Org/LBX-theme/issues/20)
 - [x] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
 - [x] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
+- [ ] [#23 - Add footer with capabilities and the contact information.](https://github.com/GreenField-Org/LBX-theme/issues/23) 
+- [ ] [#24 Call To Action Space](https://github.com/GreenField-Org/LBX-theme/issues/24)
