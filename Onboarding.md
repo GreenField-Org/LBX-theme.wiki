@@ -113,3 +113,4 @@ Green - #8cc63f, Blue - #0c74bc
 - [ ] [#27 Content Padding on desktop](https://github.com/GreenField-Org/LBX-theme/issues/27)
 - [ ] [#28 Header image change](https://github.com/GreenField-Org/LBX-theme/issues/28)
 - [ ] [#29 Header text spacing on home page](https://github.com/GreenField-Org/LBX-theme/issues/29)
+- [ ] [#30 Home page Accordion section changes](https://github.com/GreenField-Org/LBX-theme/issues/30)
