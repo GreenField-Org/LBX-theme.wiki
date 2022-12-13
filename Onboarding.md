@@ -117,3 +117,4 @@ Green - #8cc63f, Blue - #0c74bc
 - [ ] [#31 Affiliation changes](https://github.com/GreenField-Org/LBX-theme/issues/31)
 - [ ] [#32 Careers Mobile Changes](https://github.com/GreenField-Org/LBX-theme/issues/32)
 - [ ] [#33 Link hover states](https://github.com/GreenField-Org/LBX-theme/issues/33)
+- [ ] [#34 To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
