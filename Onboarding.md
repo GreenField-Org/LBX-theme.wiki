@@ -120,3 +120,7 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] [#33 - Link hover states](https://github.com/GreenField-Org/LBX-theme/issues/33)
 - [ ] [#34 - To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
 - [ ] [#35 - Page Navigation to sections](https://github.com/GreenField-Org/LBX-theme/issues/35)
+- [ ] [#38 - About Page updates](https://github.com/GreenField-Org/LBX-theme/issues/38)
+- [ ] [#39 - Services Page updates](https://github.com/GreenField-Org/LBX-theme/issues/39)
+- [ ] [#40 - Contact Page updates](https://github.com/GreenField-Org/LBX-theme/issues/40)
+- [ ] [#41 - Image updates](https://github.com/GreenField-Org/LBX-theme/issues/35)
