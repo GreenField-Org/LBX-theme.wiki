@@ -19,7 +19,7 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] Layout of the header looks choppy (phone email button) [#8 - Header redesign](https://github.com/GreenField-Org/LBX-theme/issues/8)
 - [x] Links expand or highlight to be more visually dynamic / less static [#7 - Link Highlights](https://github.com/GreenField-Org/LBX-theme/issues/7)
 - [ ] When we click the book a consult button can it just like pop up rather than take to new page? [#5 - Adding Calendly pop-up when clicking on 'book a consult'](https://github.com/GreenField-Org/LBX-theme/issues/6)
-- [ ] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
+- [x] Home page: [#2 - Home Page design & copy](https://github.com/GreenField-Org/LBX-theme/issues/2)
 > > - Delete/reword “current” and “innovative”
 > > - Lets us -&gt; Allow us to
 > > - Problems to -&gt; needs &amp;
@@ -58,8 +58,8 @@ Green - #8cc63f, Blue - #0c74bc
 ## What is the primary message of your company?
 
 - In the Works, but the flavor is -
-- [ ] Lean Biologix is a unique service provider for regulated manufacturers. We leverage a combination of current technology and lean principles to deliver efficient and manageable solutions.
-- [ ] Our close integration with your internal resources lets us fully understand your problems to provide sustainable process improvements that have a lasting impact.
+- [x] Lean Biologix is a unique service provider for regulated manufacturers. We leverage a combination of current technology and lean principles to deliver efficient and manageable solutions.
+- [x] Our close integration with your internal resources lets us fully understand your problems to provide sustainable process improvements that have a lasting impact.
 
 ## What is the style of website you’re looking for?
 
@@ -108,19 +108,19 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] Change theme on Projects Page [#21 - Theme - Projects](https://github.com/GreenField-Org/LBX-theme/issues/21)
 - [x] Change theme on Services Page [#3 - Theme - Services](https://github.com/GreenField-Org/LBX-theme/issues/3)
 - [x] [#23 - Add footer with capabilities and the contact information.](https://github.com/GreenField-Org/LBX-theme/issues/23) 
-- [ ] [#24 - Call To Action Space](https://github.com/GreenField-Org/LBX-theme/issues/24)
-- [ ] [#25 - Remove the hues from the Header images](https://github.com/GreenField-Org/LBX-theme/issues/25)
-- [ ] [#26 - Header Images](https://github.com/GreenField-Org/LBX-theme/issues/26)
-- [ ] [#27 - Content Padding on desktop](https://github.com/GreenField-Org/LBX-theme/issues/27)
-- [ ] [#28 - Header image change](https://github.com/GreenField-Org/LBX-theme/issues/28)
-- [ ] [#29 - Header text spacing on home page](https://github.com/GreenField-Org/LBX-theme/issues/29)
-- [ ] [#30 - Home page Accordion section changes](https://github.com/GreenField-Org/LBX-theme/issues/30)
-- [ ] [#31 - Affiliation changes](https://github.com/GreenField-Org/LBX-theme/issues/31)
+- [x] [#24 - Call To Action Space](https://github.com/GreenField-Org/LBX-theme/issues/24)
+- [x] [#25 - Remove the hues from the Header images](https://github.com/GreenField-Org/LBX-theme/issues/25)
+- [x] [#26 - Header Images](https://github.com/GreenField-Org/LBX-theme/issues/26)
+- [x] [#27 - Content Padding on desktop](https://github.com/GreenField-Org/LBX-theme/issues/27)
+- [x] [#28 - Header image change](https://github.com/GreenField-Org/LBX-theme/issues/28)
+- [x] [#29 - Header text spacing on home page](https://github.com/GreenField-Org/LBX-theme/issues/29)
+- [x] [#30 - Home page Accordion section changes](https://github.com/GreenField-Org/LBX-theme/issues/30)
+- [x] [#31 - Affiliation changes](https://github.com/GreenField-Org/LBX-theme/issues/31)
 - [ ] [#32 - Careers Mobile Changes](https://github.com/GreenField-Org/LBX-theme/issues/32)
 - [x] [#33 - Link hover states](https://github.com/GreenField-Org/LBX-theme/issues/33)
-- [ ] [#34 - To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
-- [ ] [#35 - Page Navigation to sections](https://github.com/GreenField-Org/LBX-theme/issues/35)
-- [ ] [#38 - About Page updates](https://github.com/GreenField-Org/LBX-theme/issues/38)
+- [x] [#34 - To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
+- [x] [#35 - Page Navigation to sections](https://github.com/GreenField-Org/LBX-theme/issues/35)
+- [x] [#38 - About Page updates](https://github.com/GreenField-Org/LBX-theme/issues/38)
 - [ ] [#39 - Services Page updates](https://github.com/GreenField-Org/LBX-theme/issues/39)
-- [ ] [#40 - Contact Page updates](https://github.com/GreenField-Org/LBX-theme/issues/40)
+- [x] [#40 - Contact Page updates](https://github.com/GreenField-Org/LBX-theme/issues/40)
 - [ ] [#41 - Image updates](https://github.com/GreenField-Org/LBX-theme/issues/35)
