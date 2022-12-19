@@ -116,7 +116,7 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] [#29 - Header text spacing on home page](https://github.com/GreenField-Org/LBX-theme/issues/29)
 - [x] [#30 - Home page Accordion section changes](https://github.com/GreenField-Org/LBX-theme/issues/30)
 - [x] [#31 - Affiliation changes](https://github.com/GreenField-Org/LBX-theme/issues/31)
-- [ ] [#32 - Careers Mobile Changes](https://github.com/GreenField-Org/LBX-theme/issues/32)
+- [x] [#32 - Careers Mobile Changes](https://github.com/GreenField-Org/LBX-theme/issues/32)
 - [x] [#33 - Link hover states](https://github.com/GreenField-Org/LBX-theme/issues/33)
 - [x] [#34 - To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
 - [x] [#35 - Page Navigation to sections](https://github.com/GreenField-Org/LBX-theme/issues/35)
