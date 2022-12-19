@@ -12,6 +12,8 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 
 ## Theme Options
 - [ ] Enable 'Back to Top' button in theme options
+- [ ] Copy Custom CSS in theme options
+- [ ] Copy Add code to the < head > of your blog section in theme integrations.
 
 
 ## Page Walkthrough
