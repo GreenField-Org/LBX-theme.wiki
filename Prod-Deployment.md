@@ -2,25 +2,33 @@
 
 High volume traffic time to avoid: Working hours are the most popular. Per Matt: 8PM or a little earlier will be fine.
 
-## Image Migration
+- [ ] Prep library with all pages and modules for easier introduction on current pages. 
+
+## Iteration 1 ( updating for lighthouse )
+
+### Image Migration
 - [ ] Time Estimation: 30 minutes
 
-# EMail OptIn
-- [ ] Update email opt in module with clients email information.
+### Theme Customization Changes
+- [ ] Update color theme
+- [ ] Update default font to 'Lato'
+- [ ] Header CSS changes in Theme Options
+- [ ] Footer Changes
+- [ ] QA Validation - Verify no issues with changes.
 
-## Theme Customization 
-- [ ] Header changes
-- [ ] Footer changes
-- [ ] Add blog post template in Theme Builder and select option to apply to all posts
-- [ ] Make sure default font is set to 'Lato'
-
-## Theme Options
+### Theme Options
 - [ ] Enable 'Back to Top' button in theme options
 - [ ] Copy Custom CSS in theme options
 - [ ] Copy Add code to the < head > of your blog section in theme integrations.
+- [ ] QA Validation - Verify no issues with changes.
 
+### Page updates
+- [ ] Update all images
+- [ ] QA Validation - Verify colors and fonts throughout site
 
-## Page Walkthrough
+## Page Iterations (TBD)
+
+Each page should have a rollout date set.  On each date the page will be rolled out to the site and verified. 
 - [ ] Home
 - [ ] About
 - [ ] Services
@@ -37,3 +45,8 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [ ] PM
 - [ ] Process Manager
 - [ ] Contact
+
+
+## White paper subscription (TBD)
+### EMail OptIn
+- [ ] Update email opt in module with clients email information.
