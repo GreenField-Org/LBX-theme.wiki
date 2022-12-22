@@ -46,7 +46,7 @@ Green - #8cc63f, Blue - #0c74bc
 
 ## Do you have preferred places for lead conversion?
 
-- [ ] Lead Generation [#12 - Lead Gen](https://github.com/GreenField-Org/LBX-theme/issues/12)
+- [x] Lead Generation [#12 - Lead Gen](https://github.com/GreenField-Org/LBX-theme/issues/12)
  
 > > - Services pages and project pages
 > > - Learn more and content gives
@@ -121,6 +121,6 @@ Green - #8cc63f, Blue - #0c74bc
 - [x] [#34 - To The Top Button](https://github.com/GreenField-Org/LBX-theme/issues/34)
 - [x] [#35 - Page Navigation to sections](https://github.com/GreenField-Org/LBX-theme/issues/35)
 - [x] [#38 - About Page updates](https://github.com/GreenField-Org/LBX-theme/issues/38)
-- [ ] [#39 - Services Page updates](https://github.com/GreenField-Org/LBX-theme/issues/39)
+- [x] [#39 - Services Page updates](https://github.com/GreenField-Org/LBX-theme/issues/39)
 - [x] [#40 - Contact Page updates](https://github.com/GreenField-Org/LBX-theme/issues/40)
-- [ ] [#41 - Image updates](https://github.com/GreenField-Org/LBX-theme/issues/35)
+- [x] [#41 - Image updates](https://github.com/GreenField-Org/LBX-theme/issues/35)
