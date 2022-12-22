@@ -5,6 +5,9 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 ## Image Migration
 - [ ] Time Estimation: 30 minutes
 
+# EMail OptIn
+- [ ] Update email opt in module with clients email information.
+
 ## Theme Customization 
 - [ ] Header changes
 - [ ] Footer changes
