@@ -12,6 +12,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [ ] Header changes
 - [ ] Footer changes
 - [ ] Add blog post template in Theme Builder and select option to apply to all posts
+- [ ] Make sure default font is set to 'Lato'
 
 ## Theme Options
 - [ ] Enable 'Back to Top' button in theme options
