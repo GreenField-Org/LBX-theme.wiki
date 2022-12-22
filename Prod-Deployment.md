@@ -49,4 +49,5 @@ Each page should have a rollout date set.  On each date the page will be rolled 
 
 ## White paper subscription (TBD)
 ### EMail OptIn
+- [ ] Add OptIn module to Services pages.
 - [ ] Update email opt in module with clients email information.
