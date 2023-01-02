@@ -6,6 +6,8 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 
 ## Iteration 1 ( updating for lighthouse )
 
+- [ ] Log into https://leanbiologix.com
+
 ### Image Migration
 - [ ] Time Estimation: 30 minutes
 
@@ -28,7 +30,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 
 ## Iterations by Page (TBD)
 
-Each page should have a rollout date set.  On each date the page will be rolled out to the site and verified. 
+Each page should have a rollout date set.  Each page will be saved into the account library for a smoother transition.  On each date the page will be rolled out to the site and verified. Pages can be done together if it is preferred. 
 - [ ] Home
 - [ ] About
 - [ ] Services
