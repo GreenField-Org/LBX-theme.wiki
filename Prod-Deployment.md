@@ -26,7 +26,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [ ] Update all images
 - [ ] QA Validation - Verify colors and fonts throughout site
 
-## Page Iterations (TBD)
+## Iterations by Page (TBD)
 
 Each page should have a rollout date set.  On each date the page will be rolled out to the site and verified. 
 - [ ] Home
