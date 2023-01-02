@@ -6,7 +6,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 
 ## Iteration 1 ( updating for lighthouse )
 
-- [ ] Log into https://leanbiologix.com
+- [ ] Login to https://leanbiologix.com
 
 ### Image Migration
 - [ ] Time Estimation: 30 minutes
