@@ -11,6 +11,10 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 ### Image Migration
 - [ ] Time Estimation: 30 minutes
 
+*** Individual Service page images can all be migrated with two exceptions:
+"facility and asset management" can stay the same as prod
+"project management" can stay the same as prod but make it less height
+
 ### Theme Customization Changes
 - [ ] Update color theme
 - [ ] Update default font to 'Lato'
