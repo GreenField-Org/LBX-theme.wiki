@@ -15,6 +15,8 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 "facility and asset management" can stay the same as prod
 "project management" can stay the same as prod but make it less height
 
+*** adjust the image on the projects page to make more performant.
+
 ### Theme Customization Changes
 - [ ] Update color theme
 - [ ] Update default font to 'Lato'
