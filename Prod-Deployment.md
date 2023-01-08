@@ -10,7 +10,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [x] Backup site.
 
 ### Image Migration
-- [ ] Time Estimation: 30 minutes
+- [x] Time Estimation: 30 minutes
 
 *** Individual Service page images can all be migrated with two exceptions:
 "facility and asset management" can stay the same as prod
@@ -32,7 +32,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [ ] QA Validation - Verify no issues with changes.
 
 ### Page updates
-- [ ] Update all images
+- [x] Update all images
 - [ ] QA Validation - Verify colors and fonts throughout site
 
 ### Service Pages
