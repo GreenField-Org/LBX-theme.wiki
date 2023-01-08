@@ -18,12 +18,16 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 
 *** adjust the image on the projects page to make more performant.
 
+### Back to top
+- [x] Add back to top button
+
 ### Theme Customization Changes
 - [ ] Update color theme
-- [ ] Update default font to 'Lato'
+- [x] Update default font to 'Lato'
 - [ ] Header CSS changes in Theme Options
-- [ ] Footer Changes
 - [ ] QA Validation - Verify no issues with changes.
+
+*** Footer Changes not needed for first iteration
 
 ### Theme Options
 - [ ] Enable 'Back to Top' button in theme options
