@@ -67,3 +67,79 @@ Each page should have a rollout date set.  Each page will be saved into the acco
 ### EMail OptIn
 - [ ] Add OptIn module to Services pages.
 - [ ] Update email opt in module with clients email information.
+
+
+
+##Original custom CSS in theme options  
+
+#footer-info { font-size: 12px; text-align: center; float: none; }
+#footer-widgets .footer-widget .sub-menu { display: none; }
+
+.lb-book-consult a {
+	background-color: #8fbf3d;
+	padding: 4px;
+}
+.lb-book-consult a:hover { color: #0f75bc !important; }
+
+#lb-projects-page .et_pb_post .post-meta { display: none; }
+
+.wdform-required { color: red; }
+
+.et_pb_post .post-meta a { font-style: italic; }
+.et_pb_post .post-meta a:hover { text-decoration: underline; }
+#left-area .post-meta { display: none; }
+.tagcloud a { color: #000000 !important; }
+
+.form_maker_widget .fm-form .wdform-label,
+.form_maker_widget .wdform-required { font-size: 70%; }
+.form_maker_widget .fm-form-container.fm-theme1 .fm-form input[type="text"] { height: 30px; }
+.form_maker_widget .fm-form .wdform-field:not([type="type_hidden"]) { padding: 3px 10px 3px 0px; }
+.form_maker_widget .fm-form-container.fm-theme1 .fm-form .button-submit { background: #8cc63f; color: #ffffff; text-transform: uppercase; border: none; }
+.form_maker_widget .fm-header-title { color: #105686; font-size: 18px !important; font-weight: bold; }
+.form_maker_widget .fm-form .fm-header-bg { padding: 10px 0; }
+
+.widget_archive a { color: #0f75bc !important; }
+.widget_archive a:hover { color: #000000 !important; }
+
+.et_pb_bg_layout_dark .et_pb_slide_description { text-shadow: none; }
+.et_pb_bg_layout_dark h4 {
+	color: #0F75BC !important;
+	font-size: 22px !important; 
+	font-weight: normal;
+    line-height: 140%;
+}
+
+@media (min-width: 981px) { .lb-book-consult { float: right; } }
+@media (max-width: 980px) {	.lb-book-consult { text-align: center; margin-top: 6px; margin-bottom: 10px; } }
+
+.et_pb_text ul { padding-top: 10px; padding-left: 2.5rem; }
+.et_pb_widget { float: none; }
+.et_pb_widget a { color: #ffffff; }
+.et_pb_widget a:hover { color: #8cc63f; }
+.et_pb_gutters3.et_pb_footer_columns3 .footer-widget .fwidget { margin-bottom: 0; }
+/* Set the Divi Mobile Nav to Fixed on scroll */
+@media (max-width: 980px) {
+.et_non_fixed_nav.et_transparent_nav #main-header, .et_non_fixed_nav.et_transparent_nav #top-header, .et_fixed_nav #main-header, .et_fixed_nav #top-header {
+    position: fixed;
+}
+}
+.et_mobile_menu {
+    overflow: scroll !important;
+    max-height: 83vh;
+}
+/* Add the word MENU after the mobile nav hamburger icon */
+.mobile_menu_bar:after {
+    content: 'MENU';
+    bottom: 10px;
+    left: 10%;
+    position: relative !important;
+    color: #FFF;
+}
+/* Change the hamburger icon to an X when opened */
+.mobile_nav.opened .mobile_menu_bar:before {
+    content: '4d';
+}
+
+ul ul {
+    list-style-type: circle !important;
+}
