@@ -40,7 +40,7 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [x] QA Validation - Verify colors and fonts throughout site
 
 ### Service Pages
-- [ ] Add Blog carousel to service pages
+- [x] Add Blog carousel to service pages
 
 ## Iterations by Page (TBD)
 
