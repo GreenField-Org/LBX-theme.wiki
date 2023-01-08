@@ -22,22 +22,22 @@ High volume traffic time to avoid: Working hours are the most popular. Per Matt:
 - [x] Add back to top button
 
 ### Theme Customization Changes
-- [ ] Update color theme
+- [x] Update color theme
 - [x] Update default font to 'Lato'
-- [ ] Header CSS changes in Theme Options
-- [ ] QA Validation - Verify no issues with changes.
+- [x] Header CSS changes in Theme Options
+- [x] QA Validation - Verify no issues with changes.
 
 *** Footer Changes not needed for first iteration
 
 ### Theme Options
-- [ ] Enable 'Back to Top' button in theme options
-- [ ] Copy Custom CSS in theme options
-- [ ] Copy Add code to the < head > of your blog section in theme integrations.
-- [ ] QA Validation - Verify no issues with changes.
+- [x] Enable 'Back to Top' button in theme options
+- [x] Copy Custom CSS in theme options
+- [x] Copy Add code to the < head > of your blog section in theme integrations.
+- [x] QA Validation - Verify no issues with changes.
 
 ### Page updates
 - [x] Update all images
-- [ ] QA Validation - Verify colors and fonts throughout site
+- [x] QA Validation - Verify colors and fonts throughout site
 
 ### Service Pages
 - [ ] Add Blog carousel to service pages
